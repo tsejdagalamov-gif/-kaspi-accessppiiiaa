@@ -1,0 +1,16 @@
+{
+  "name": "kaspi-access",
+  "version": "1.0.0",
+  "description": "Kaspi access system with Telegram",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build needed'"
+  },
+  "keywords": ["kaspi", "access"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}

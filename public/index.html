@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0,maximum-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="none">
+<title>Kaspi.kz - Главная</title>
+<link rel="icon" href="/img/favicon.ico">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kaspi.kz">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/1024x1024bb.png">
+<style>
+body{
+  font-family: system-ui,-apple-system,Arial,sans-serif;
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#f5f6f8;
+  padding:20px;
+}
+.box{
+  width:min(420px, 92vw);
+  background:#fff;
+  border-radius:14px;
+  padding:40px 22px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  text-align:center;
+}
+.logo{
+  width:120px;
+  height:120px;
+  margin:0 auto 20px;
+  border-radius:20px;
+  overflow:hidden;
+}
+.logo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+h2{margin:0 0 12px; font-size:28px}
+p{margin:0 0 20px; color:#555; font-size:15px; line-height:1.5}
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  border-radius:12px;
+  border:none;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:600;
+  text-decoration:none;
+  background:#111;
+  color:#fff;
+  transition:all 0.3s;
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 5px 15px rgba(0,0,0,.2)}
+.btn:active{transform:translateY(0)}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="logo">
+    <img src="/img/1024x1024bb.png" alt="Kaspi.kz">
+  </div>
+  <h2>Добро пожаловать</h2>
+  <p>Это главная страница сайта Kaspi.kz</p>
+  <p>Если вы видите эту страницу - вы авторизованы ✅</p>
+  <a href="/access.html" class="btn">Перейти на доступ</a>
+</div>
+</body>
+</html>

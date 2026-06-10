@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0,maximum-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Доступ заблокирован</title>
+<link rel="icon" href="/img/favicon.ico">
+<style>
+body{
+  font-family: system-ui,-apple-system,Arial,sans-serif;
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#f5f6f8;
+}
+.box{
+  width:min(420px, 92vw);
+  background:#fff;
+  border-radius:14px;
+  padding:40px 22px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  text-align:center;
+}
+.logo{
+  width:88px;
+  height:88px;
+  margin:0 auto 20px;
+}
+.icon{
+  font-size:80px;
+}
+h2{margin:0 0 12px; color:#d32f2f}
+p{margin:0 0 16px; color:#555; font-size:14px; line-height:1.5}
+.warning{
+  background:#ffebee;
+  border:1px solid #ef5350;
+  border-radius:8px;
+  padding:16px;
+  margin:16px 0;
+  color:#c62828;
+}
+.btn{
+  display:inline-block;
+  padding:12px 24px;
+  background:#0088cc;
+  color:#fff;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+  cursor:pointer;
+  border:none;
+}
+.btn:hover{opacity:.9}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="logo">
+    <div class="icon">🔒</div>
+  </div>
+  <h2>Доступ заблокирован</h2>
+  <div class="warning">
+    <strong>Ваш ключ доступа был заблокирован.</strong>
+  </div>
+  <p>Причины блокировки:</p>
+  <ul style="text-align:left; margin:16px 0">
+    <li>Попытка несанкционированного доступа</li>
+    <li>Нарушение условий использования</li>
+    <li>Множественные попытки с неверным кодом</li>
+  </ul>
+  <p>Для разблокировки свяжитесь с администратором:</p>
+  <a class="btn" href="https://t.me/orixman" target="_blank">Написать в Telegram</a>
+</div>
+</body>
+</html>
